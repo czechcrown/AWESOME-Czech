@@ -29,7 +29,8 @@ List of the useful Czech websites (FREE).
 
 **Auta:**
 * **[ČKP](https://ic.ckp.cz/ICwww/servlet?_page=searchSPZ&lngID=1)** / **[epojištění](https://www.epojisteni.cz/)** / **[SPZ peníze](https://spz.penize.cz)** - Registrační značky
-* **[dataovozidlech](https://dataovozidlech.cz/)** / **[kontrolatachometru](https://kontrolatachometru.cz)** - kontrola vozidla přes VIN
+* **[dataovozidlech](https://dataovozidlech.cz/)** / **[kontrolatachometru](https://kontrolatachometru.cz)** / **[https://api-gw.app.slavia-pojistovna.cz/pov/v1/vehicles/vin/{VIN}](https://api-gw.app.slavia-pojistovna.cz/pov/v1/vehicles/vin/VF33CNFUL84515665)** - Informace o vozidle přes VIN
+* **[https://api-gw.app.slavia-pojistovna.cz/pov/v1/vehicles/license-plate/{RZ}](https://api-gw.app.slavia-pojistovna.cz/pov/v1/vehicles/license-plate/2J87863)** - Informace o vozidle přes RZ(SPZ) 
 
 **Doktoři:**
 * **[Národní registr poskytovatelů zdravotních služeb](https://nrpzs.uzis.cz/)**
