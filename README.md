@@ -100,6 +100,7 @@ List of the useful Czech websites (FREE).
 * **[NajdiSlevu](https://www.najdislevu.cz/)** - najdi slevy produktů/letáky
 * **[Geekboy slevy](https://www.geekboy.cz/slevy/)** - Vyhledávač zajimavých slev
 * **[Heureka](https://www.heureka.cz/)** / **[zbozi](https://zbozi.cz)** - Agregátor eshopů
+* **[PriceInfo](https://priceinfo.cz/)** - Vyhledávání elektroniky podle čárového kódu (EAN) a porovnání cen v českých obchodech
 
 ---
 
