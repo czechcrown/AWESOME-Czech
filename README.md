@@ -120,6 +120,7 @@ List of the useful Czech websites (FREE).
 * **[CryptoCzechia — Registr MiCA ČNB (CSV)](https://cryptoczechia.com/cs/vyzkum/registr-mica/?utm_source=github&utm_medium=referral&utm_campaign=awesome_czech)** - Živý otevřený registr licencovaných krypto poskytovatelů v ČR pod ČNB a EU passportingem (CC BY 4.0)
 * **[CryptoCzechia — Kalkulačka 3letého časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/?utm_source=github&utm_medium=referral&utm_campaign=awesome_czech)** - Bezplatná kalkulačka časového a hodnotového testu (100 000 Kč / 40 mil. Kč) pro daně z kryptoměn v ČR 2026
 * **[CryptoCzechia — Týden v Česku (Magazín)](https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/?utm_source=github&utm_medium=referral&utm_campaign=awesome_czech)** - Nezávislý český magazín o daních, regulaci MiCA, bankách a AI na trhu práce v ČR
+* **[Jednotný kurz GFŘ](https://allratestoday.com/tax-authority-rates-api/gfrcz/)** - Jednotné kurzy Generálního finančního ředitelství pro přepočet příjmů a výdajů v cizí měně v daňovém přiznání (§ 38 ZDP), 31 měn; stránka v angličtině, API s klíčem, historie placená
 
 *Tento seznam je vytvořen pouze pro informační účely.*
 
